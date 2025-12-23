@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<!-- Original URI: https://harmonic-analysis.neocities.org/ -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmonic Analysis</title>
+    <link rel="stylesheet" href="puzzle13style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Day ??: Harmonic Analysis</h1>
+            <div class="subtitle">A love story.</div>
+        </header>
+        
+        <!--<main class="hidden">-->
+        <main class="content">
+            
+            <!-- Part 1 -->
+            <section id="part-one">
+                <div class="part-header">
+                    <h2 class="part-title">--- Part One ---</h2>
+                    <!--<div class="part-status" id="part-one-status">Not solved</div>-->
+                </div>
+                
+                <div class="part-content">
+                    <p>
+                     You come across an elf string quartet, but their <a href="https://en.wikipedia.org/wiki/Music">music</a> is even worse than usual.
+                     Between songs, you can overhear them grumbling about the state of their instruments.
+                     As you don't want your Christmas ruined by their <a href="https://en.wikipedia.org/wiki/Merzbow">noise</a>, you decide to head to the instrument shop and see if you can help out.
+                    </p>
+                    <p>
+                     When you arrive, you are surprised to find a <a href="https://danbooru.donmai.us/posts?tags=solo">lone</a> <a href="https://danbooru.donmai.us/posts?tags=height_difference">short</a>, cute, <a href="https://danbooru.donmai.us/posts?tags=shy">shy</a>, <a href="https://danbooru.donmai.us/posts?tags=glasses">glasses-wearing</a>, <a href="https://danbooru.donmai.us/posts?tags=long_sleeves">long-sleeved</a> elf <a href="https://danbooru.donmai.us/posts?tags=crossdressing">girl</a> running the shop.
+                     Overcoming your anxieties, you ask her about the situation.
+                     Apparently, the <a href="https://en.wikipedia.org/wiki/Luthier">master luthier</a> has suddenly gone on holiday and left his sole apprentice in charge.
+                     Woefully overworked and undertrained, she is clearly struggling with tuning the strings on everyone's instruments.
+                     Clearly, this is a job for you to help out with.
+                    </p>
+                    
+                    <p>
+                     Strings come in different lengths. For example, a string of <strong>length 13</strong> looks as follows when at rest:
+                    </p>
+<div class="ascii-art small">
+y     v
+0     x
+1     x
+2     x
+3     x
+4     x
+5     x
+6     x
+7     x
+8     x
+9     x
+10    x
+11    x
+12    x
+      ^
+</div>
+                    <p>
+                     <strong>The xs are the string itself</strong>, while the ^ and v characters are the mounts holding the string in place.
+                     The coordinates on the left are <strong>only guides</strong> and not part of the string.
+                    </p>
+                    <p>
+                      When a string is plucked, it starts to <strong>vibrate</strong>. In simple cases, the vibration can be described as
+                      <strong>as a single harmonic</strong>:<br>
+                      Starting from the top, the string <strong>zig-zags downwards between points of maximum displacement</strong>;
+                      this maximum displacement is called the <strong>amplitude</strong> of the harmonic.
+                      Since the ends of the string are held in place, the displacement at the top and bottom must be <strong>zero</strong>.
+                    </p>
+                    <p>
+                     For example, when the above string is plucked, it could produce one of <strong>four different harmonics</strong>
+                     (which are named after their amplitudes):
+                    </p>
+<div class="ascii-art small">
+<strong>Harmonic 1          Harmonic 2          Harmonic 3          Harmonic 6     </strong>
+y      v            y      v            y      v            y      v      
+0      x            0      x            0      x            0      x      
+1      |x           1      |x           1      |x           1      |x     
+2      x            2      |-x          2      |-x          2      |-x    
+3     x|            3      |x           3      |--x         3      |--x   
+4      x            4      x            4      |-x          4      |---x  
+5      |x           5     x|            5      |x           5      |----x 
+6      x            6    x-|            6      x            6      |-----x
+7     x|            7     x|            7     x|            7      |----x 
+8      x            8      x            8    x-|            8      |---x  
+9      |x           9      |x           9   x--|            9      |--x   
+10     x            10     |-x          10   x-|            10     |-x    
+11    x|            11     |x           11    x|            11     |x     
+12     x            12     x            12     x            12     x      
+       ^                   ^                   ^                   ^      
+</div>
+
+
+                    <p>
+                     You first make sure you understand harmonics and amplitudes properly.
+                     If you add up all possible amplitudes for the string of length 13, you get <strong>1 + 2 + 3 + 6 = 12</strong>.
+                    </p>
+                    <p>
+                     Your <a href="https://en.wikipedia.org/wiki/Noose">string</a> has length <span id="puzzle-input" class="puzzle-number">0</span>.⃰
+                     <br>
+                     <strong>What is the sum of all amplitudes this string could produce?</strong>
+                    </p>
+                    
+                    <div class="input-group">
+                        <label class="input-label" for="answer-one">Your Answer (Part 1):</label>
+                        <div class="input-with-button">
+                            <input type="text" id="answer-one" class="puzzle-input" placeholder="Enter a number">
+                            <button id="submit-one" class="submit-button">Submit Answer</button>
+                        </div>
+                        <div class="hint" id="hint-one"></div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Part 2 (Initially Hidden) -->
+            <section id="part-two" class="hidden">
+                <div class="part-header">
+                    <h2 class="part-title">--- Part Two ---</h2>
+                    <!--<div class="part-status" id="part-two-status">Not solved</div>-->
+                </div>
+                
+                <div class="part-content">
+                    <p>
+                     The girl starts gesticulating wildly. Apparently, depending on the tuning of the string,
+                     <strong>MANY harmonics</strong> will be excited <strong>simultaneously</strong>;
+                     each one will either be excited to the <strong>right</strong>,
+                     to the <strong>left</strong>, or <strong>stay in place</strong>.
+                     The displacements at each position are <strong>added</strong>.
+                   </p>
+                   <p>
+                    For example, if you take the above string and excite harmonic <strong>2</strong> to the <strong>right</strong>,
+                    <strong>3</strong> also to the <strong>right</strong>,
+                    and <strong>6</strong> to the <strong>left</strong>, they will superimpose like this:
+                   </p>
+<div class="ascii-art small">
+y            v  
+0            x  
+1            |x 
+2            |-x
+3            |x 
+4          x-|  
+5       x----|  
+6    x-------|  
+7     x------|  
+8      x-----|  
+9       x----|  
+10         x-|  
+11          x|  
+12           x  
+             ^  
+</div>
+                  <p>
+                   The girl is close to tears. For the best sound,
+                   the string should be tuned so that the <strong>peak displacement</strong> is <strong>maximized</strong>.
+                   The above configuration achieves a peak displacement of <strong>8</strong> (at <strong>y = 6</strong>),
+                   and this is indeed the maximum possible for length 13.
+                   <br>
+                   Rummaging through drawers, you also find a <strong>string of length 1001</strong> which was perfectly tuned by the master.
+                   After examining it, you find that it has a peak displacement of <strong>728</strong> (at <strong>y = 333</strong>).
+                  </p>
+                  <p>
+                   What is the maximum peak displacement achievable for your string?
+                  </p>
+                    <div class="input-group">
+                        <label class="input-label" for="answer-two">Your Answer (Part 2):</label>
+                        <div class="input-with-button">
+                            <input type="text" id="answer-two" class="puzzle-input" placeholder="Enter a number">
+                            <button id="submit-two" class="submit-button">Submit Answer</button>
+                        </div>
+                        <div class="hint" id="hint-two"></div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Success Message (Initially Hidden) -->
+            <section id="success-message" class="hidden">
+              <div class="part-header">
+                    <h2 class="part-title">--- Epilogue ---</h2>
+              </div>
+              <div class="part-content">
+                <p>
+                  The girl's lips curl into a bright smile as her face turns to joy!
+                  Finally, she can tune everyone's instruments and save Christmas from being a dissonant mess.
+                </p>
+                <p>
+                  However, it seems like something is still bothering her.
+                  You remember the effect you usually have on women, and start hurrying to the exit.
+                </p>
+                <p>
+                  Just before you leave, she asks you to stop. It seems that you weren't actually the problem this time.
+                  She tells you that, even knowing how to tune the instruments, it will still be a lot of work to finish in time --
+                  she could really need a capable (and unemployed) helper.
+                </p>
+                <p>
+                  🌲❤️🌲 Might this be your first truly <strong>Merry Christmas</strong>? 🌲❤️🌲
+                </p>
+              </div>
+            </section>
+            
+        </main>
+        
+        <footer>
+            <p> ⃰ This page doesn't save cookies, if you reload the page you will get a new input.</p>
+        </footer>
+    </div>
+    
+    <script src="puzzle13script.js"></script>
+</body>
+</html>

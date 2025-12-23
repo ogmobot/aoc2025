@@ -1,0 +1,383 @@
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
+
+/* body {
+  background-color: white;
+  color: black;
+  font-family: Verdana;
+} */
+
+/* CSS Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Source Code Pro', 'Roboto Mono', monospace;
+    background-color: #0f0f23;
+    color: #cccccc;
+    line-height: 1.5;
+    padding: 20px;
+    background-image: 
+        radial-gradient(#111122 1px, transparent 1px),
+        radial-gradient(#111122 1px, transparent 1px);
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px;
+    min-height: 100vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    /*body {*/
+    /*display: flex;*/
+    flex-direction: column;
+    /*justify-content: center;*/
+    /*align-items: center;*/
+    /*min-height: 100vh;*/
+    /*margin: 0;*/
+    /*padding: 20px;*/
+
+
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Styles */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #333340;
+    padding-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    text-shadow: 0 0 1px #ffffff, 0 0 10px #ffffff;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #99cc99;
+    margin-bottom: 20px;
+}
+
+/* Main Content */
+.content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+a {
+    color: #00ff00 !important; /* Bright green instead of dark green */
+    text-decoration: none;
+}
+
+a:hover {
+    color: #99ff99 !important; /* Even brighter on hover */
+    text-decoration: underline;
+}
+
+/* ASCII Art Boxes */
+.ascii-box {
+    background-color: #10101a;
+    border: 1px solid #333340;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 10px rgba(0, 100, 0, 0.2);
+    display: inline-block;
+}
+
+.success-box {
+    border-color: #00cc00;
+    box-shadow: 0 0 15px rgba(0, 200, 0, 0.4);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 15px rgba(0, 200, 0, 0.4); }
+    50% { box-shadow: 0 0 25px rgba(0, 200, 0, 0.6); }
+    100% { box-shadow: 0 0 15px rgba(0, 200, 0, 0.4); }
+}
+
+.box-title {
+    font-size: 1.4rem;
+    color: #00cc00;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #333340;
+}
+
+.ascii-art {
+    font-family: 'Courier New', monospace;
+    white-space: pre;
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.3;
+    overflow-x: auto;
+    padding: 15px;
+    background-color: #080810;
+    border-radius: 3px;
+    border: 1px solid #222230;
+    text-align: center;
+    width: auto;
+    display: inline-block;
+}
+
+.ascii-art.small {
+    font-size: 12px;
+}
+
+.puzzle-number {
+    font-size: 1.2rem;
+    color: #ffff66;
+    font-weight: bold;
+    display: inline-block;
+    padding: 0 0px;
+}
+
+/* Puzzle Meta Info */
+.puzzle-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #333340;
+}
+
+.meta-item {
+    font-size: 0.9rem;
+}
+
+.meta-label {
+    color: #9999cc;
+}
+
+/* Part Sections */
+.part-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.part-title {
+    font-size: 1.5rem;
+    color: #3399ff;
+    margin: 0;
+}
+
+.part-status {
+    padding: 5px 15px;
+    background-color: #222233;
+    border: 1px solid #444455;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: #cccccc;
+}
+
+.part-status.solved {
+    background-color: #003300;
+    border-color: #00cc00;
+    color: #99ff99;
+}
+
+.part-content {
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.part-content p {
+    margin-bottom: 20px;
+    color: #aaaaaa;
+}
+
+/* Input Groups */
+.input-group {
+    margin: 25px 0;
+}
+
+.input-label {
+    display: block;
+    color: #99cc99;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.input-with-button {
+    display: flex;
+    gap: 10px;
+}
+
+.puzzle-input {
+    flex: 1;
+    background-color: #080810;
+    border: 1px solid #333340;
+    color: #cccccc;
+    padding: 12px 15px;
+    font-family: 'Source Code Pro', monospace;
+    border-radius: 3px;
+    font-size: 1.1rem;
+}
+
+.puzzle-input:focus {
+  
+    outline: none;
+    border-color: #00cc00;
+    box-shadow: 0 0 5px rgba(0, 200, 0, 0.3);
+}
+
+.submit-button {
+    background-color: #003300;
+    color: #99ff99;
+    border: 1px solid #00cc00;
+    padding: 8px 13px;
+    font-family: 'Source Code Pro', monospace;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+.submit-button:hover {
+    background-color: #005500;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+}
+
+.submit-button:disabled {
+    background-color: #222233;
+    border-color: #444455;
+    color: #666677;
+    cursor: not-allowed;
+}
+
+.secondary-button {
+    background-color: #222233;
+    color: #cccccc;
+    border: 1px solid #444455;
+    padding: 8px 15px;
+    font-family: 'Source Code Pro', monospace;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.secondary-button:hover {
+    background-color: #333344;
+    border-color: #555566;
+}
+
+.celebrate-button {
+    display: block;
+    margin: 20px auto 0;
+    background-color: #330033;
+    color: #ff99ff;
+    border: 1px solid #cc00cc;
+    padding: 15px 30px;
+    font-family: 'Source Code Pro', monospace;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.celebrate-button:hover {
+    background-color: #550055;
+    box-shadow: 0 0 15px rgba(255, 0, 255, 0.3);
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+/* Hint Text */
+.hint {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    min-height: 20px;
+}
+
+.hint.correct {
+    color: #00cc00;
+}
+
+.hint.incorrect {
+    color: #ff6666;
+}
+
+/* Hidden Class */
+.hidden {
+    display: none !important;
+}
+
+/* Success Text */
+.success-text {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #99ff99;
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #333340;
+    color: #666677;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .puzzle-number {
+        font-size: 2rem;
+    }
+    
+    .input-with-button {
+        flex-direction: column;
+    }
+    
+    .submit-button {
+        width: 100%;
+    }
+    
+    .puzzle-meta {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    
+    .part-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
